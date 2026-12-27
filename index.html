@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lab.oasobi.me</title>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f6f8;
+      --fg: #1b1b1f;
+      --muted: #6b6b75;
+      --card: #ffffff;
+      --border: #e2e2e8;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111114;
+        --fg: #f1f1f4;
+        --muted: #9a9aa5;
+        --card: #1a1a1f;
+        --border: #2c2c34;
+        --accent: #7ab3ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      line-height: 1.6;
+    }
+    main { width: 100%; max-width: 520px; }
+    h1 {
+      margin: 0 0 20px;
+      font-size: 1.7rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+    }
+    a.card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 0.15s ease;
+    }
+    a.card:hover { border-color: var(--accent); }
+    a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .name { font-weight: 600; }
+    .arrow { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>lab.oasobi.me</h1>
+    <a class="card" href="./skinpackager/">
+      <span class="name">skinpackager</span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+  </main>
+</body>
+</html>
